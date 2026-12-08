@@ -1,29 +1,29 @@
 const players = [
-    { 
-        name: "Nuno (Rhattee) Charnprasertkij", 
+    {
+        name: "Nuno (Rhattee) Charnprasertkij",
         attendance: 2,
         weeklyPuzzle: 0,
         monthlyPuzzle: 0,
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
-        name: "Jaden Cockayne", 
+    {
+        name: "Jaden Cockayne",
         attendance: 0,
         weeklyPuzzle: 0,
         monthlyPuzzle: 0,
         puzzleComments: 0,
-        tournaments: 0 
+        tournaments: 0
     },
-    { 
-        name: "Malachi Elliott", 
+    {
+        name: "Malachi Elliott",
         attendance: 1,
         weeklyPuzzle: 0,
         monthlyPuzzle: 0,
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
+    {
         name: "Isaac Fickett",
         attendance: 7,
         weeklyPuzzle: 0,
@@ -31,15 +31,15 @@ const players = [
         puzzleComments: 0,
         tournaments: 1
     },
-    { 
+    {
         name: "Levy (Natthadetch) Hengpongthorn",
         attendance: 4,
-        weeklyPuzzle: 0,
-        monthlyPuzzle: 0,
+        weeklyPuzzle: 1,
+        monthlyPuzzle: 1,
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
+    {
         name: "Tonnam (Putthima) Lertwirojkul",
         attendance: 5,
         weeklyPuzzle: 0,
@@ -50,20 +50,20 @@ const players = [
     {
         name: "Nate (Nacin) Limthongkul",
         attendance: 8,
-        weeklyPuzzle: 2,
-        monthlyPuzzle: 0,
+        weeklyPuzzle: 0,
+        monthlyPuzzle: 6,
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
-        name: "Aton (Aton) Liu", 
+    {
+        name: "Aton (Aton) Liu",
         attendance: 1,
         weeklyPuzzle: 0,
         monthlyPuzzle: 0,
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
+    {
         name: "Anna (Anna) Lo",
         attendance: 0,
         weeklyPuzzle: 0,
@@ -71,7 +71,7 @@ const players = [
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
+    {
         name: "Micah (Micah) Lo",
         attendance: 0,
         weeklyPuzzle: 0,
@@ -79,63 +79,63 @@ const players = [
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
-        name: "SolRay (Nanon) Nivataphand", 
+    {
+        name: "SolRay (Nanon) Nivataphand",
         attendance: 6,
-        weeklyPuzzle: 4,
-        monthlyPuzzle: 0,
+        weeklyPuzzle: 2,
+        monthlyPuzzle: 3,
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
-        name: "Fenix Plunkett", 
+    {
+        name: "Fenix Plunkett",
         attendance: 7,
         weeklyPuzzle: 0,
         monthlyPuzzle: 0,
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
-        name: "Ivan (Ivan David) Pulikkan", 
+    {
+        name: "Ivan (Ivan David) Pulikkan",
         attendance: 0,
-        weeklyPuzzle: 1,
+        weeklyPuzzle: 0,
         monthlyPuzzle: 0,
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
-        name: "Leo (Arlyn) Roteseree", 
+    {
+        name: "Leo (Arlyn) Roteseree",
         attendance: 6,
-        weeklyPuzzle: 2,
-        monthlyPuzzle: 0,
+        weeklyPuzzle: 3,
+        monthlyPuzzle: 4,
         puzzleComments: 0,
         tournaments: 3
     },
-    { 
-        name: "Grace (Nattha) Sakdibhornssup", 
+    {
+        name: "Grace (Nattha) Sakdibhornssup",
         attendance: 8,
-        weeklyPuzzle: 1,
-        monthlyPuzzle: 0,
+        weeklyPuzzle: 0,
+        monthlyPuzzle: 1,
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
+    {
         name: "Bohden Sheridan",
         attendance: 7,
-        weeklyPuzzle: 2,
+        weeklyPuzzle: 0,
         monthlyPuzzle: 0,
         puzzleComments: 0,
         tournaments: 4
     },
-    { 
-        name: "Pete (Pitchya) Suwankeeree", 
+    {
+        name: "Pete (Pitchya) Suwankeeree",
         attendance: 8,
-        weeklyPuzzle: 5,
-        monthlyPuzzle: 0,
+        weeklyPuzzle: 1,
+        monthlyPuzzle: 5,
         puzzleComments: 0,
         tournaments: 2
     },
-    { 
+    {
         name: "Penguin (Teetat) Tanakornkul",
         attendance: 2,
         weeklyPuzzle: 0,
@@ -143,19 +143,19 @@ const players = [
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
-        name: "Jerry (Zhengheng) Wen", 
+    {
+        name: "Jerry (Zhengheng) Wen",
         attendance: 7,
         weeklyPuzzle: 0,
         monthlyPuzzle: 0,
         puzzleComments: 0,
         tournaments: 0
     },
-    { 
-        name: "Vince (Vincent) Yodpijit", 
+    {
+        name: "Vince (Vincent) Yodpijit",
         attendance: 8,
-        weeklyPuzzle: 3,
-        monthlyPuzzle: 0,
+        weeklyPuzzle: 2,
+        monthlyPuzzle: 2,
         puzzleComments: 0,
         tournaments: 5
     }
