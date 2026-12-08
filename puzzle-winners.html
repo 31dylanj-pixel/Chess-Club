@@ -2,28 +2,21 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Puzzle Winners - Chess Club</title>
 
     <link rel="icon" type="image/png" href="favicon.png">
-
     <link rel="stylesheet" href="style.css">
 
     <link
         href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet"
     >
-
 </head>
 
 <body>
-
-<!-- ========================================
-     SIDEBAR NAVIGATION
-======================================== -->
 
 <header class="topbar" id="topbar">
 
@@ -49,935 +42,701 @@
         <a href="objectives.html" class="topbar-link"><span class="topbar-icon">🎯</span><span>Objectives</span></a>
         <a href="rules.html" class="topbar-link"><span class="topbar-icon">📜</span><span>Rules &amp; Points</span></a>
         <a href="puzzle-winners.html" class="topbar-link"><span class="topbar-icon">🧩</span><span>Puzzle Winners</span></a>
-        <a href="https://classroom.google.com/c/ODc0NTU4MTgyODM5" target="_blank" rel="noopener" class="topbar-link"><span class="topbar-icon">📚</span><span>Classroom</span><span class="topbar-external">&#8599;</span></a>
+        <a href="https://classroom.google.com/c/ODc0NTU4MTgyODM5" target="_blank" rel="noopener" class="topbar-link">
+            <span class="topbar-icon">📚</span><span>Classroom</span><span class="topbar-external">&#8599;</span>
+        </a>
     </nav>
 
 </header>
 
 <div class="topbar-overlay" id="topbarOverlay"></div>
 
-    
-    <main class="container">
+<main class="container">
 
-        <h1>🏆 Puzzle Winners</h1>
+    <h1>🏆 Puzzle Winners</h1>
 
-        <p class="tagline">
-            Celebrating the players who completed our puzzles.
-        </p>
+    <p class="tagline">
+        Celebrating the players who completed our puzzles.
+    </p>
 
-        <a class="back-btn" href="index.html">
-            Back to Home
-        </a>
+    <a class="back-btn" href="index.html">
+        Back to Home
+    </a>
 
+    <!-- LATEST RESULTS -->
 
-        <!-- ========================================
-             LATEST RESULTS
-        ========================================= -->
+    <section class="latest-results">
 
-        <section class="latest-results">
+        <div class="latest-header">
 
-            <div class="latest-header">
-
-                <div class="latest-icon">
-                    🏆
-                </div>
-
-                <div>
-                    <span class="section-label">
-                        LATEST RESULTS
-                    </span>
-
-                    <h2>
-                        Our newest puzzle champions
-                    </h2>
-                </div>
-
-            </div>
-
-
-            <div class="latest-grid">
-
-                <!-- WEEK -->
-
-                <div class="latest-result">
-
-                    <div class="result-type">
-                        PUZZLE OF THE WEEK
-                    </div>
-
-                    <div class="result-winner">
-                        🥇
-                        <strong>Vince</strong>
-                    </div>
-
-                    <div class="result-details">
-                        Puzzle #6
-                        <span>•</span>
-                        Oct 28
-                    </div>
-
-                </div>
-
-
-                <!-- MONTH -->
-
-                <div class="latest-result">
-
-                    <div class="result-type">
-                        PUZZLE OF THE MONTH
-                    </div>
-
-                    <div class="result-winner">
-                        🥇
-                        <strong>Nate</strong>
-                    </div>
-
-                    <div class="result-details">
-                        Puzzle #1
-                        <span>•</span>
-                        September
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ========================================
-             WEEKLY WINNERS
-        ========================================= -->
-
-        <section class="winner-section">
-
-            <div class="section-heading">
-
-                <div class="heading-icon">
-                    🧩
-                </div>
-
-                <div>
-                    <h2>
-                        Puzzle of the Week
-                    </h2>
-
-                    <p>
-                        Weekly puzzle rankings and results.
-                    </p>
-                </div>
-
-            </div>
-
-            <!-- WEEK 5 -->
-
-            <div class="winner-card">
-
-                <div class="winner-card-header">
-
-                    <div>
-                        <span class="winner-number">
-                            PUZZLE #6
-                        </span>
-
-                        <h3>
-                            October 28
-                        </h3>
-                    </div>
-
-                    <span class="winner-badge">
-                        CURRENT
-                    </span>
-
-                </div>
-
-
-                <div class="podium-grid">
-
-                    <div class="podium-player first">
-
-                        <span class="podium-medal">
-                            🥇
-                        </span>
-
-                        <strong>
-                            Vince
-                        </strong>
-
-                        <small>
-                            1st Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player second">
-
-                        <span class="podium-medal">
-                            🥈
-                        </span>
-
-                        <strong>
-                            Pete
-                        </strong>
-
-                        <small>
-                            2nd Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player third">
-
-                        <span class="podium-medal">
-                            🥉
-                        </span>
-
-                        <strong>
-                            Solray
-                        </strong>
-
-                        <small>
-                            3rd Place
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-                <div class="other-winners">
-
-                    <div class="other-winner">
-                        <span>4th</span>
-                        <strong>Nate</strong>
-                    </div>
-
-                    <div class="other-winner">
-                        <span>5th</span>
-                        <strong>Leo</strong>
-                    </div>
-
-                    <div class="other-winner honorable">
-                        <span>HM</span>
-                        <strong>Grace</strong>
-                    </div>
-
-                </div>
-
-            </div>
-            
-            <!-- WEEK 5 -->
-
-            <div class="winner-card">
-
-                <div class="winner-card-header">
-
-                    <div>
-                        <span class="winner-number">
-                            PUZZLE #5
-                        </span>
-
-                        <h3>
-                            October 7
-                        </h3>
-                    </div>
-
-                </div>
-
-
-                <div class="podium-grid">
-
-                    <div class="podium-player first">
-
-                        <span class="podium-medal">
-                            🥇
-                        </span>
-
-                        <strong>
-                            Pete
-                        </strong>
-
-                        <small>
-                            1st Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player second">
-
-                        <span class="podium-medal">
-                            🥈
-                        </span>
-
-                        <strong>
-                            Solray
-                        </strong>
-
-                        <small>
-                            2nd Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player third">
-
-                        <span class="podium-medal">
-                            🥉
-                        </span>
-
-                        <strong>
-                            Bohden
-                        </strong>
-
-                        <small>
-                            3rd Place
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-                <div class="other-winners">
-
-                    <div class="other-winner">
-                        <span>4th</span>
-                        <strong>Leo</strong>
-                    </div>
-
-                    <div class="other-winner">
-                        <span>5th</span>
-                        <strong>Ivan</strong>
-                    </div>
-
-                </div>
-
-            </div>
-            
-            <!-- WEEK 4 -->
-
-            <div class="winner-card">
-
-                <div class="winner-card-header">
-
-                    <div>
-                        <span class="winner-number">
-                            PUZZLE #4
-                        </span>
-
-                        <h3>
-                            September 16
-                        </h3>
-                    </div>
-
-                </div>
-
-
-                <div class="podium-grid">
-
-                    <div class="podium-player first">
-
-                        <span class="podium-medal">
-                            🥇
-                        </span>
-
-                        <strong>
-                            Fenix
-                        </strong>
-
-                        <small>
-                            1st Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player second">
-
-                        <span class="podium-medal">
-                            🥈
-                        </span>
-
-                        <strong>
-                            Pete
-                        </strong>
-
-                        <small>
-                            2nd Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player third">
-
-                        <span class="podium-medal">
-                            🥉
-                        </span>
-
-                        <strong>
-                            Vince
-                        </strong>
-
-                        <small>
-                            3rd Place
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-                <div class="other-winners">
-
-                    <div class="other-winner">
-                        <span>4th</span>
-                        <strong>Leo</strong>
-                    </div>
-
-                    <div class="other-winner">
-                        <span>5th</span>
-                        <strong>Nuno (By Time)</strong>
-                    </div>
-
-                </div>
-
-            </div>
-            
-             <!-- WEEK 3 -->
-
-            <div class="winner-card">
-
-                <div class="winner-card-header">
-
-                    <div>
-                        <span class="winner-number">
-                            PUZZLE #3
-                        </span>
-
-                        <h3>
-                            September 16
-                        </h3>
-                    </div>
-
-                </div>
-
-
-                <div class="podium-grid">
-
-                    <div class="podium-player first">
-
-                        <span class="podium-medal">
-                            🥇
-                        </span>
-
-                        <strong>
-                            Vince
-                        </strong>
-
-                        <small>
-                            1st Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player second">
-
-                        <span class="podium-medal">
-                            🥈
-                        </span>
-
-                        <strong>
-                            Solray
-                        </strong>
-
-                        <small>
-                            2nd Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player third">
-
-                        <span class="podium-medal">
-                            🥉
-                        </span>
-
-                        <strong>
-                            Fenix
-                        </strong>
-
-                        <small>
-                            3rd Place
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-                <div class="other-winners">
-
-                    <div class="other-winner">
-                        <span>4th</span>
-                        <strong>Aton</strong>
-                    </div>
-
-                    <div class="other-winner">
-                        <span>5th</span>
-                        <strong>Nuno</strong>
-                    </div>
-
-                    <div class="other-winner honorable">
-                        <span>HM</span>
-                        <strong>Grace, Pete</strong>
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- WEEK 2 -->
-
-            <div class="winner-card">
-
-                <div class="winner-card-header">
-
-                    <div>
-                        <span class="winner-number">
-                            PUZZLE #2
-                        </span>
-
-                        <h3>
-                            September 8
-                        </h3>
-                    </div>
-
-                </div>
-
-
-                <div class="podium-grid">
-
-                    <div class="podium-player first">
-
-                        <span class="podium-medal">
-                            🥇
-                        </span>
-
-                        <strong>
-                            Solray
-                        </strong>
-
-                        <small>
-                            1st Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player second">
-
-                        <span class="podium-medal">
-                            🥈
-                        </span>
-
-                        <strong>
-                            Fenix
-                        </strong>
-
-                        <small>
-                            2nd Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player third">
-
-                        <span class="podium-medal">
-                            🥉
-                        </span>
-
-                        <strong>
-                            Vince
-                        </strong>
-
-                        <small>
-                            3rd Place
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-                <div class="other-winners">
-
-                    <div class="other-winner">
-                        <span>4th</span>
-                        <strong>Grace</strong>
-                    </div>
-
-                    <div class="other-winner">
-                        <span>5th</span>
-                        <strong>Nuno</strong>
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- WEEK 1 -->
-
-            <div class="winner-card">
-
-                <div class="winner-card-header">
-
-                    <div>
-                        <span class="winner-number">
-                            PUZZLE #1
-                        </span>
-
-                        <h3>
-                            September 1
-                        </h3>
-                    </div>
-
-                </div>
-
-
-                <div class="podium-grid">
-
-                    <div class="podium-player first">
-
-                        <span class="podium-medal">
-                            🥇
-                        </span>
-
-                        <strong>
-                            Fenix
-                        </strong>
-
-                        <small>
-                            1st Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player second">
-
-                        <span class="podium-medal">
-                            🥈
-                        </span>
-
-                        <strong>
-                            Nuno
-                        </strong>
-
-                        <small>
-                            2nd Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player third">
-
-                        <span class="podium-medal">
-                            🥉
-                        </span>
-
-                        <strong>
-                            Grace Sak
-                        </strong>
-
-                        <small>
-                            3rd Place
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-                <div class="other-winners">
-
-                    <div class="other-winner">
-                        <span>4th</span>
-                        <strong>Vince</strong>
-                    </div>
-
-                    <div class="other-winner">
-                        <span>5th</span>
-                        <strong>Ivan</strong>
-                    </div>
-
-                    <div class="other-winner honorable">
-                        <span>HM</span>
-                        <strong>Solray, Isaac, Anna L, Nate, Levy</strong>
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- WEEK 0 -->
-
-            <div class="winner-card">
-
-                <div class="winner-card-header">
-
-                    <div>
-                        <span class="winner-number">
-                            PUZZLE #0
-                        </span>
-
-                        <h3>
-                            August 25
-                        </h3>
-                    </div>
-
-                </div>
-
-
-                <div class="podium-grid">
-
-                    <div class="podium-player first">
-
-                        <span class="podium-medal">
-                            🥇
-                        </span>
-
-                        <strong>
-                            Fenix
-                        </strong>
-
-                        <small>
-                            1st Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player second">
-
-                        <span class="podium-medal">
-                            🥈
-                        </span>
-
-                        <strong>
-                            Leo
-                        </strong>
-
-                        <small>
-                            2nd Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player third">
-
-                        <span class="podium-medal">
-                            🥉
-                        </span>
-
-                        <strong>
-                            Vincent
-                        </strong>
-
-                        <small>
-                            3rd Place
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-                <div class="other-winners">
-
-                    <div class="other-winner">
-                        <span>4th</span>
-                        <strong>Bohden</strong>
-                    </div>
-
-                    <div class="other-winner">
-                        <span>5th</span>
-                        <strong>Grace Sak</strong>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ========================================
-             MONTHLY WINNERS
-        ========================================= -->
-
-        <section class="winner-section">
-
-            <div class="section-heading">
-
-                <div class="heading-icon">
-                    🗓️
-                </div>
-
-                <div>
-                    <h2>
-                        Puzzle of the Month
-                    </h2>
-
-                    <p>
-                        Monthly puzzle champions and results.
-                    </p>
-                </div>
-
-            </div>
-
-
-            <!-- MONTH 1 -->
-
-            <div class="winner-card">
-
-                <div class="winner-card-header">
-
-                    <div>
-                        <span class="winner-number">
-                            PUZZLE #1
-                        </span>
-
-                        <h3>
-                            September
-                        </h3>
-                    </div>
-
-                    <span class="winner-badge">
-                        CURRENT
-                    </span>
-
-                </div>
-
-
-                <div class="podium-grid">
-
-                    <div class="podium-player first">
-
-                        <span class="podium-medal">
-                            🥇
-                        </span>
-
-                        <strong>
-                            Nate
-                        </strong>
-
-                        <small>
-                            1st Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player second">
-
-                        <span class="podium-medal">
-                            🥈
-                        </span>
-
-                        <strong>
-                            Pete
-                        </strong>
-
-                        <small>
-                            2nd Place
-                        </small>
-
-                    </div>
-
-
-                    <div class="podium-player third">
-
-                        <span class="podium-medal">
-                            🥉
-                        </span>
-
-                        <strong>
-                            Grace
-                        </strong>
-
-                        <small>
-                            3rd Place
-                        </small>
-
-                    </div>
-
-                </div>
-
-
-                <div class="other-winners">
-
-                    <div class="other-winner">
-                        <span>4th</span>
-                        <strong>Vince</strong>
-                    </div>
-
-                    <div class="other-winner">
-                        <span>5th</span>
-                        <strong>Leo</strong>
-                    </div>
-
-                    <div class="other-winner honorable">
-                        <span>HM</span>
-                        <strong>Fenix, Bohden</strong>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ========================================
-             FOOTER MESSAGE
-        ========================================= -->
-
-        <section class="winners-closing">
-
-            <span>♟</span>
+            <div class="latest-icon">🏆</div>
 
             <div>
+                <span class="section-label">LATEST RESULTS</span>
+                <h2>Our newest puzzle champions</h2>
+            </div>
 
-                <strong>
-                    Every puzzle is another chance to improve.
-                </strong>
+        </div>
 
-                <p>
-                    Think carefully, solve creatively, and see where you rank.
-                </p>
+        <div class="latest-grid">
+
+            <div class="latest-result">
+
+                <div class="result-type">PUZZLE OF THE WEEK</div>
+
+                <div class="result-winner">
+                    🥇
+                    <strong>Leo</strong>
+                </div>
+
+                <div class="result-details">
+                    Puzzle #8
+                </div>
 
             </div>
 
-        </section>
+            <div class="latest-result">
 
+                <div class="result-type">PUZZLE OF THE MONTH</div>
 
-    </main>
+                <div class="result-winner">
+                    🥇
+                    <strong>Nate</strong>
+                </div>
 
-    <script src="nav.js"></script>
-    
+                <div class="result-details">
+                    Puzzle #2
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- WEEKLY WINNERS -->
+
+    <section class="winner-section">
+
+        <div class="section-heading">
+
+            <div class="heading-icon">🧩</div>
+
+            <div>
+                <h2>Puzzle of the Week</h2>
+                <p>Weekly puzzle rankings and results.</p>
+            </div>
+
+        </div>
+
+        <!-- WEEK 8 -->
+
+        <div class="winner-card">
+
+            <div class="winner-card-header">
+                <div>
+                    <span class="winner-number">PUZZLE #8</span>
+                    <h3>Latest Results</h3>
+                </div>
+
+                <span class="winner-badge">CURRENT</span>
+            </div>
+
+            <div class="podium-grid">
+
+                <div class="podium-player first">
+                    <span class="podium-medal">🥇</span>
+                    <strong>Leo</strong>
+                    <small>1st Place</small>
+                </div>
+
+                <div class="podium-player second">
+                    <span class="podium-medal">🥈</span>
+                    <strong>Vince</strong>
+                    <small>2nd Place</small>
+                </div>
+
+                <div class="podium-player third">
+                    <span class="podium-medal">🥉</span>
+                    <strong>Solray</strong>
+                    <small>3rd Place</small>
+                </div>
+
+            </div>
+
+            <div class="other-winners">
+
+                <div class="other-winner">
+                    <span>4th</span>
+                    <strong>Pete</strong>
+                </div>
+
+                <div class="other-winner">
+                    <span>5th</span>
+                    <strong>Levy</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- WEEK 7 (HISTORICAL - NO NEW POINTS) -->
+
+        <div class="winner-card">
+
+            <div class="winner-card-header">
+                <div>
+                    <span class="winner-number">PUZZLE #7</span>
+                    <h3>Previous Results</h3>
+                </div>
+            </div>
+
+            <div class="podium-grid">
+
+                <div class="podium-player first">
+                    <span class="podium-medal">🥇</span>
+                    <strong>Vince</strong>
+                    <small>1st Place</small>
+                </div>
+
+                <div class="podium-player second">
+                    <span class="podium-medal">🥈</span>
+                    <strong>Pete</strong>
+                    <small>2nd Place</small>
+                </div>
+
+                <div class="podium-player third">
+                    <span class="podium-medal">🥉</span>
+                    <strong>Leo</strong>
+                    <small>3rd Place</small>
+                </div>
+
+            </div>
+
+            <div class="other-winners">
+
+                <div class="other-winner">
+                    <span>4th</span>
+                    <strong>Grace</strong>
+                </div>
+
+                <div class="other-winner">
+                    <span>5th</span>
+                    <strong>Levy</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- WEEK 6 -->
+
+        <div class="winner-card">
+
+            <div class="winner-card-header">
+                <div>
+                    <span class="winner-number">PUZZLE #6</span>
+                    <h3>October 28</h3>
+                </div>
+            </div>
+
+            <div class="podium-grid">
+
+                <div class="podium-player first">
+                    <span class="podium-medal">🥇</span>
+                    <strong>Vince</strong>
+                    <small>1st Place</small>
+                </div>
+
+                <div class="podium-player second">
+                    <span class="podium-medal">🥈</span>
+                    <strong>Pete</strong>
+                    <small>2nd Place</small>
+                </div>
+
+                <div class="podium-player third">
+                    <span class="podium-medal">🥉</span>
+                    <strong>Solray</strong>
+                    <small>3rd Place</small>
+                </div>
+
+            </div>
+
+            <div class="other-winners">
+
+                <div class="other-winner">
+                    <span>4th</span>
+                    <strong>Nate</strong>
+                </div>
+
+                <div class="other-winner">
+                    <span>5th</span>
+                    <strong>Leo</strong>
+                </div>
+
+                <div class="other-winner honorable">
+                    <span>HM</span>
+                    <strong>Grace</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- WEEK 5 -->
+
+        <div class="winner-card">
+
+            <div class="winner-card-header">
+                <div>
+                    <span class="winner-number">PUZZLE #5</span>
+                    <h3>October 7</h3>
+                </div>
+            </div>
+
+            <div class="podium-grid">
+
+                <div class="podium-player first">
+                    <span class="podium-medal">🥇</span>
+                    <strong>Pete</strong>
+                    <small>1st Place</small>
+                </div>
+
+                <div class="podium-player second">
+                    <span class="podium-medal">🥈</span>
+                    <strong>Solray</strong>
+                    <small>2nd Place</small>
+                </div>
+
+                <div class="podium-player third">
+                    <span class="podium-medal">🥉</span>
+                    <strong>Bohden</strong>
+                    <small>3rd Place</small>
+                </div>
+
+            </div>
+
+            <div class="other-winners">
+
+                <div class="other-winner">
+                    <span>4th</span>
+                    <strong>Leo</strong>
+                </div>
+
+                <div class="other-winner">
+                    <span>5th</span>
+                    <strong>Ivan</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- WEEK 4 -->
+
+        <div class="winner-card">
+
+            <div class="winner-card-header">
+                <div>
+                    <span class="winner-number">PUZZLE #4</span>
+                    <h3>September 16</h3>
+                </div>
+            </div>
+
+            <div class="podium-grid">
+
+                <div class="podium-player first">
+                    <span class="podium-medal">🥇</span>
+                    <strong>Fenix</strong>
+                    <small>1st Place</small>
+                </div>
+
+                <div class="podium-player second">
+                    <span class="podium-medal">🥈</span>
+                    <strong>Pete</strong>
+                    <small>2nd Place</small>
+                </div>
+
+                <div class="podium-player third">
+                    <span class="podium-medal">🥉</span>
+                    <strong>Vince</strong>
+                    <small>3rd Place</small>
+                </div>
+
+            </div>
+
+            <div class="other-winners">
+
+                <div class="other-winner">
+                    <span>4th</span>
+                    <strong>Leo</strong>
+                </div>
+
+                <div class="other-winner">
+                    <span>5th</span>
+                    <strong>Nuno (By Time)</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- WEEK 3 -->
+
+        <div class="winner-card">
+
+            <div class="winner-card-header">
+                <div>
+                    <span class="winner-number">PUZZLE #3</span>
+                    <h3>September 16</h3>
+                </div>
+            </div>
+
+            <div class="podium-grid">
+
+                <div class="podium-player first">
+                    <span class="podium-medal">🥇</span>
+                    <strong>Vince</strong>
+                    <small>1st Place</small>
+                </div>
+
+                <div class="podium-player second">
+                    <span class="podium-medal">🥈</span>
+                    <strong>Solray</strong>
+                    <small>2nd Place</small>
+                </div>
+
+                <div class="podium-player third">
+                    <span class="podium-medal">🥉</span>
+                    <strong>Fenix</strong>
+                    <small>3rd Place</small>
+                </div>
+
+            </div>
+
+            <div class="other-winners">
+
+                <div class="other-winner">
+                    <span>4th</span>
+                    <strong>Aton</strong>
+                </div>
+
+                <div class="other-winner">
+                    <span>5th</span>
+                    <strong>Nuno</strong>
+                </div>
+
+                <div class="other-winner honorable">
+                    <span>HM</span>
+                    <strong>Grace, Pete</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- WEEK 2 -->
+
+        <div class="winner-card">
+
+            <div class="winner-card-header">
+                <div>
+                    <span class="winner-number">PUZZLE #2</span>
+                    <h3>September 8</h3>
+                </div>
+            </div>
+
+            <div class="podium-grid">
+
+                <div class="podium-player first">
+                    <span class="podium-medal">🥇</span>
+                    <strong>Solray</strong>
+                    <small>1st Place</small>
+                </div>
+
+                <div class="podium-player second">
+                    <span class="podium-medal">🥈</span>
+                    <strong>Fenix</strong>
+                    <small>2nd Place</small>
+                </div>
+
+                <div class="podium-player third">
+                    <span class="podium-medal">🥉</span>
+                    <strong>Vince</strong>
+                    <small>3rd Place</small>
+                </div>
+
+            </div>
+
+            <div class="other-winners">
+
+                <div class="other-winner">
+                    <span>4th</span>
+                    <strong>Grace</strong>
+                </div>
+
+                <div class="other-winner">
+                    <span>5th</span>
+                    <strong>Nuno</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- WEEK 1 -->
+
+        <div class="winner-card">
+
+            <div class="winner-card-header">
+                <div>
+                    <span class="winner-number">PUZZLE #1</span>
+                    <h3>September 1</h3>
+                </div>
+            </div>
+
+            <div class="podium-grid">
+
+                <div class="podium-player first">
+                    <span class="podium-medal">🥇</span>
+                    <strong>Fenix</strong>
+                    <small>1st Place</small>
+                </div>
+
+                <div class="podium-player second">
+                    <span class="podium-medal">🥈</span>
+                    <strong>Nuno</strong>
+                    <small>2nd Place</small>
+                </div>
+
+                <div class="podium-player third">
+                    <span class="podium-medal">🥉</span>
+                    <strong>Grace Sak</strong>
+                    <small>3rd Place</small>
+                </div>
+
+            </div>
+
+            <div class="other-winners">
+
+                <div class="other-winner">
+                    <span>4th</span>
+                    <strong>Vince</strong>
+                </div>
+
+                <div class="other-winner">
+                    <span>5th</span>
+                    <strong>Ivan</strong>
+                </div>
+
+                <div class="other-winner honorable">
+                    <span>HM</span>
+                    <strong>Solray, Isaac, Anna L, Nate, Levy</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- WEEK 0 -->
+
+        <div class="winner-card">
+
+            <div class="winner-card-header">
+                <div>
+                    <span class="winner-number">PUZZLE #0</span>
+                    <h3>August 25</h3>
+                </div>
+            </div>
+
+            <div class="podium-grid">
+
+                <div class="podium-player first">
+                    <span class="podium-medal">🥇</span>
+                    <strong>Fenix</strong>
+                    <small>1st Place</small>
+                </div>
+
+                <div class="podium-player second">
+                    <span class="podium-medal">🥈</span>
+                    <strong>Leo</strong>
+                    <small>2nd Place</small>
+                </div>
+
+                <div class="podium-player third">
+                    <span class="podium-medal">🥉</span>
+                    <strong>Vincent</strong>
+                    <small>3rd Place</small>
+                </div>
+
+            </div>
+
+            <div class="other-winners">
+
+                <div class="other-winner">
+                    <span>4th</span>
+                    <strong>Bohden</strong>
+                </div>
+
+                <div class="other-winner">
+                    <span>5th</span>
+                    <strong>Grace Sak</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MONTHLY WINNERS -->
+
+    <section class="winner-section">
+
+        <div class="section-heading">
+
+            <div class="heading-icon">🗓️</div>
+
+            <div>
+                <h2>Puzzle of the Month</h2>
+                <p>Monthly puzzle champions and results.</p>
+            </div>
+
+        </div>
+
+        <!-- MONTH 2 -->
+
+        <div class="winner-card">
+
+            <div class="winner-card-header">
+                <div>
+                    <span class="winner-number">PUZZLE #2</span>
+                    <h3>Latest Results</h3>
+                </div>
+
+                <span class="winner-badge">CURRENT</span>
+            </div>
+
+            <div class="podium-grid">
+
+                <div class="podium-player first">
+                    <span class="podium-medal">🥇</span>
+                    <strong>Nate</strong>
+                    <small>1st Place</small>
+                </div>
+
+                <div class="podium-player second">
+                    <span class="podium-medal">🥈</span>
+                    <strong>Pete</strong>
+                    <small>2nd Place</small>
+                </div>
+
+                <div class="podium-player third">
+                    <span class="podium-medal">🥉</span>
+                    <strong>Leo</strong>
+                    <small>3rd Place</small>
+                </div>
+
+            </div>
+
+            <div class="other-winners">
+
+                <div class="other-winner">
+                    <span>4th</span>
+                    <strong>Solray</strong>
+                </div>
+
+                <div class="other-winner">
+                    <span>5th</span>
+                    <strong>Vince</strong>
+                </div>
+
+                <div class="other-winner honorable">
+                    <span>HM</span>
+                    <strong>Grace, Levy</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- MONTH 1 -->
+
+        <div class="winner-card">
+
+            <div class="winner-card-header">
+                <div>
+                    <span class="winner-number">PUZZLE #1</span>
+                    <h3>September</h3>
+                </div>
+            </div>
+
+            <div class="podium-grid">
+
+                <div class="podium-player first">
+                    <span class="podium-medal">🥇</span>
+                    <strong>Nate</strong>
+                    <small>1st Place</small>
+                </div>
+
+                <div class="podium-player second">
+                    <span class="podium-medal">🥈</span>
+                    <strong>Pete</strong>
+                    <small>2nd Place</small>
+                </div>
+
+                <div class="podium-player third">
+                    <span class="podium-medal">🥉</span>
+                    <strong>Grace</strong>
+                    <small>3rd Place</small>
+                </div>
+
+            </div>
+
+            <div class="other-winners">
+
+                <div class="other-winner">
+                    <span>4th</span>
+                    <strong>Vince</strong>
+                </div>
+
+                <div class="other-winner">
+                    <span>5th</span>
+                    <strong>Leo</strong>
+                </div>
+
+                <div class="other-winner honorable">
+                    <span>HM</span>
+                    <strong>Fenix, Bohden</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER MESSAGE -->
+
+    <section class="winners-closing">
+
+        <span>♟</span>
+
+        <div>
+            <strong>
+                Every puzzle is another chance to improve.
+            </strong>
+
+            <p>
+                Think carefully, solve creatively, and see where you rank.
+            </p>
+        </div>
+
+    </section>
+
+</main>
+
+<script src="nav.js"></script>
+
 </body>
-
 </html>
